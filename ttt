@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Powerstrike Official | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #080810;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #11111d;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #a855f7;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 85vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background: radial-gradient(circle, #32105c, #080810 70%);
+}
+
+.hero h1 {
+  font-size: clamp(35px, 8vw, 65px);
+  margin-bottom: 15px;
+}
+
+.hero h1 span { color: #a855f7; }
+
+.hero p {
+  color: #c4c4d0;
+  margin-bottom: 28px;
+}
+
+.btn {
+  display: inline-block;
+  background: #9333ea;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #7e22ce;
+  transform: scale(1.05);
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+h2 {
+  font-size: 32px;
+  color: #c084fc;
+  margin-bottom: 30px;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+}
+
+.game-card {
+  background: #171725;
+  padding: 30px 20px;
+  border: 1px solid #39304c;
+  border-radius: 15px;
+  transition: .3s;
+}
+
+.game-card:hover {
+  transform: translateY(-8px);
+  border-color: #a855f7;
+}
+
+.game-card h3 {
+  margin-bottom: 12px;
+}
+
+.game-card p {
+  color: #aaa;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.about {
+  background: #11111d;
+}
+
+.about p {
+  max-width: 650px;
+  margin: auto;
+  color: #bbb;
+  line-height: 1.8;
+}
+
+.contact p {
+  color: #bbb;
+  margin-bottom: 20px;
+}
+
+footer {
+  background: #11111d;
+  padding: 25px;
+  text-align: center;
+  color: #888;
+}
+
+@media(max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a { margin: 0 7px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">POWERSTRIKE</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#games">Games</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>POWERSTRIKE <span>OFFICIAL</span></h1>
+  <p>Welcome to my gaming development portfolio.</p>
+  <a href="#games" class="btn">EXPLORE MY GAMES</a>
+</div>
+
+<section id="games">
+  <h2>MY PROJECTS</h2>
+
+  <div class="games">
+
+    <div class="game-card">
+      <h3>MMV</h3>
+      <p>A multiplayer murder mystery gaming experience.</p>
+      <a href="#" class="btn">Coming Soon</a>
+    </div>
+
+    <div class="game-card">
+      <h3>Project 2</h3>
+      <p>Another exciting game currently in development.</p>
+      <a href="#" class="btn">Coming Soon</a>
+    </div>
+
+    <div class="game-card">
+      <h3>Project 3</h3>
+      <p>New adventures and games are coming soon.</p>
+      <a href="#" class="btn">Coming Soon</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>ABOUT ME</h2>
+  <p>
+    Welcome to Powerstrike Official!
+    I am a game developer and creator.
+    I build games, explore new ideas, and
+    create exciting experiences for players.
+    Follow my journey as I develop new projects!
+  </p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>CONTACT ME</h2>
+  <p>Want to work together or follow my projects?</p>
+  <a href="mailto:your@email.com" class="btn">EMAIL ME</a>
+</section>
+
+<footer>
+  © 2026 Powerstrike Official | All Rights Reserved
+</footer>
+
+</body>
+</html>
